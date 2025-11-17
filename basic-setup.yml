@@ -1,0 +1,9 @@
+---
+- hosts:
+    - ansible-workshop
+  roles:
+    - basic-setup
+  vars_files:
+    - secrets.yml
+  vars:
+    basic_setup_shell: "/bin/bash"
