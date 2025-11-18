@@ -1,0 +1,4 @@
+basic_setup_shell: "/bin/bash"
+basic_setup_packages:
+  - btop
+  - ncdu

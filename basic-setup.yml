@@ -2,7 +2,7 @@
 - hosts:
     - ansible-workshop
   roles:
-    - basic-setup
+    - basic_setup
   vars_files:
     - secrets.yml
   vars:

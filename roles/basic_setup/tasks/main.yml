@@ -1,0 +1,10 @@
+---
+- name: Install packages
+  ansible.builtin.package:
+    name: "{{ basic_setup_packages }}"
+
+- name: Add ssh keys to authorized_keys for users
+  ansible.posix.authorized_key:
+    key: "{{ item }}"
+    user: "root"
+  loop: "{{ basic_setup_ssh_keys }}"
